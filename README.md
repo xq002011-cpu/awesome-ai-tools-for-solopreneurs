@@ -1,22 +1,30 @@
-# Awesome AI Tools for Solopreneurs
+# Awesome AI Tools & Compliance Stack for Solopreneurs
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-Curated operator-first AI tools for solopreneurs: practical picks, real pricing, and clear use cases.
+Curated operator-first AI tools, deterministic US entity/tax calculators, and Remote MCP agent endpoints for global solopreneurs and one-person companies.
 
-Maintained by [StackBuilt](https://stackbuilt.co).
-Use StackBuilt for implementation guides and ROI-driven tool decisions.
+Maintained by [One Person Company](https://onepersoncompany.com/?utm_source=github&utm_medium=referral&utm_campaign=awesome_ai_solopreneurs) (Rooster Rooster LLC).
+
+## Free Interactive US LLC, Banking, MoR & Tax Calculators + Agent MCP (`v1.6.0`)
+
+Before paying software subscriptions or forming an entity, verify your exact break-even math and compliance stack (English, 中文, Español, Português):
+
+- [Custom Founder Execution Dossier (Free)](https://onepersoncompany.com/newsletter?utm_source=github&utm_campaign=awesome_ai_solopreneurs) — Instant tailored blueprint: non-SSN IRS Form SS-4 fax sheet, Mercury/Airwallex/Stripe KYC checklist, Form 5472 capital ledger, and `.ics` deadline alerts.
+- [Merchant of Record (Paddle / Dodo) vs. US LLC + Stripe Calculator](https://onepersoncompany.com/mor-vs-us-llc-calculator?utm_source=github&utm_campaign=awesome_ai_solopreneurs) — Calculate the exact monthly revenue where forming a `$100` Wyoming LLC + US Stripe beats `5%–6%` MoR fees.
+- [Non-Resident IRS Form SS-4 EIN Fax Builder](https://onepersoncompany.com/ein-ss4-fax-guide-non-residents?utm_source=github&utm_campaign=awesome_ai_solopreneurs) & [EIN vs. ITIN Checker](https://onepersoncompany.com/itin-vs-ein-non-resident-checker?utm_source=github&utm_campaign=awesome_ai_solopreneurs) — Apply for a free IRS EIN without an SSN (`Line 7b: Foreign`).
+- [Mercury, Airwallex, Wise & US Stripe KYC Readiness Auditor](https://onepersoncompany.com/mercury-stripe-kyc-checklist-non-residents?utm_source=github&utm_campaign=awesome_ai_solopreneurs) — Prevent neobank rejection and Stripe first-payout freezes.
+- [FinCEN BOI Exemption vs. IRS Form 5472 ($25,000 Penalty) Checker](https://onepersoncompany.com/fincen-boi-foreign-owned-llc-2027-checker?utm_source=github&utm_campaign=awesome_ai_solopreneurs) & [Single-Member vs. Multi-Member Foreign LLC Calculator](https://onepersoncompany.com/single-member-vs-multi-member-foreign-llc?utm_source=github&utm_campaign=awesome_ai_solopreneurs).
+- [Zero-Auth Remote MCP Server (`v1.6.0`, 23 tools) & Portable `SKILL.md`](https://onepersoncompany.com/mcp?utm_source=github&utm_campaign=awesome_ai_solopreneurs) — Connect Claude Code (`claude mcp add --transport http onepersoncompany https://onepersoncompany.com/api/mcp`), Cursor, ChatGPT Actions (`/openapi.json`), or [`us-llc-5472-mcp`](https://github.com/xq002011-cpu/us-llc-5472-mcp).
 
 ## Policy
 - This list is curated for practical usage and business outcomes.
-- Links in this repository are non-affiliate.
-- Affiliate links and disclosures stay on stackbuilt.co.
+- Links in this repository are direct and non-affiliate.
 
 ## Snapshot
-- Tools: 62
-- Free tools: 45
-- Founder-tested picks: 22
-- Last sync: 2026-02-27
+- Tools & Calculators: 75+
+- Free tools: 58
+- Last sync: 2026-12-27
 
 ## Contents
 - [AI Video](#ai-video) (7)
